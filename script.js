@@ -97,12 +97,14 @@ const galleryData = {
   reels: {
     title: "Reels Gallery",
     videos: [
-      "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-01.mp4?updatedAt=1798571009632",
-      "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-02.mp4?updatedAt=1798571045600",
-      "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-03.mp4?updatedAt=1798571041522",
       "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-04.mp4?updatedAt=1798571021024",
-      "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-05.mp4?updatedAt=1798571009900",
-      "https://ik.imagekit.io/Lakhan2kumar3/videos/reel-06.mp4?updatedAt=1798571043400",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/Color%20Matte_1.mp4?updatedAt=1798826204360",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/99-%20SUCCESSFUL%20People%20Think%20Like%20This%20-%20RICH%20Mindset%20ft.%20Sandeep%20Jethwani%20%20FO%2050%20-%20Raj%20Shamani_1080p_1.mp4?updatedAt=1798826274879",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/Short%20Podcast_2_prob%204.mp4?updatedAt=1798826275059",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/prob4.mp4?updatedAt=1798826293075",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/Sequence%2001.mp4?updatedAt=1798826301305",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/x%20ray%205.mp4?updatedAt=1798826305498",
+      "https://ik.imagekit.io/Lakhan2kumar3/videos/2026-08-20%2021-08-15-esv2-100p-bg-m-music-m_2.mp4?updatedAt=1798826365491",
     ]
   },
 colorgrading: {
@@ -121,6 +123,7 @@ documentary: {
     "https://ik.imagekit.io/Lakhan2kumar3/videos/documentary-02.mp4?updatedAt=1798571037510",
   ]
 },
+
   cinematic: {
     title: "Cinematic Gallery",
     videos: [
